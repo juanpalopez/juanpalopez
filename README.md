@@ -20,6 +20,7 @@ Off the clock I rebuild the things I depend on, from scratch, to find out why th
 
 ```text
 building   stratum                 a layer-1 blockchain from scratch (Rust)
+           neonhive                a terminal UI that animates AI coding agents (Rust)
            kingdom-of-the-fold     a papercraft tower-defense game (Godot 4)
 reading    Raft · CRDTs · linearizability · Kotlin coroutine internals
 writing    juanpalopez.github.io/writing
@@ -39,6 +40,13 @@ writing    juanpalopez.github.io/writing
       <h4>⛓️ <a href="https://github.com/juanpalopez/stratum">Stratum</a></h4>
       Blockchains aren't magic. A layer-1 built from scratch, one crate at a time: keys and signatures, Merkle tries, libp2p gossip, consensus that evolves from PoA to Raft to Tendermint BFT, and a gas-metered bytecode VM.<br><br>
       <code>Rust</code> <code>tokio</code> <code>libp2p</code> <code>consensus</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🐝 <a href="https://github.com/juanpalopez/neonhive">neonhive</a></h4>
+      What are my agents actually doing? A terminal UI that turns Claude Code and Codex CLI sessions into a live, animated graph of agents and subagents: replay with a scrubbable timeline, a Gantt view, cost estimates, stuck and loop detection, and a per-agent audit trail. It only reads transcripts: no network code, no writes.<br><br>
+      <code>Rust</code> <code>ratatui</code> <code>TUI</code> <code>AI agents</code>
     </td>
   </tr>
   <tr>
