@@ -10,7 +10,7 @@
 @keyframes show{0%{opacity:1}33.33%{opacity:0}100%{opacity:0}}
 .p0{animation:show 12s step-end infinite;animation-delay:0s;opacity:0}
 .c0{animation:type0 12s infinite;animation-delay:0s}
-@keyframes type0{0%{transform:translateX(0);animation-timing-function:steps(52)}11%{transform:translateX(686.4px)}100%{transform:translateX(686.4px)}}
+@keyframes type0{0%{transform:translateX(0);animation-timing-function:steps(54)}11%{transform:translateX(712.8px)}100%{transform:translateX(712.8px)}}
 .p1{animation:show 12s step-end infinite;animation-delay:4s;opacity:0}
 .c1{animation:type1 12s infinite;animation-delay:4s}
 @keyframes type1{0%{transform:translateX(0);animation-timing-function:steps(43)}11%{transform:translateX(567.6px)}100%{transform:translateX(567.6px)}}
@@ -32,7 +32,7 @@
   <text x="60" y="170" class="mono muted" font-size="18">Senior Software Engineer · Trade Republic · London</text>
   <text x="60" y="222" class="mono" font-size="22" fill="#3ddc97">›</text>
   <g class="p0">
-    <text x="84" y="222" class="mono typed" textLength="686.4" lengthAdjust="spacingAndGlyphs">distributed systems for money that must not get lost</text>
+    <text x="84" y="222" class="mono typed" textLength="712.8" lengthAdjust="spacingAndGlyphs">event-driven systems that keep working when parts fail</text>
     <g class="c0"><rect x="84" y="200" width="814" height="32" fill="#0d1117"/><rect class="blink" x="86" y="203" width="11" height="24" fill="#3ddc97"/></g>
   </g>
   <g class="p1">
