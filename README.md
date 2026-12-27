@@ -10,9 +10,13 @@
   <a href="https://linkedin.com/in/juanlopezguzman"><b>linkedin</b></a>
 </p>
 
-I'm a software engineer who builds distributed systems: event-driven services in Kotlin, Kafka and Kubernetes, designed to keep working when parts of them fail. Currently at **Trade Republic**, previously at **Meta** and **Braze**.
+<p align="center">
+  <a href="https://github.com/juanpalopez"><img src="./assets/stats.svg" width="100%" alt="My GitHub contributions over the last year: a green activity grid, with the split between commits, pull requests, code review and issues"></a>
+</p>
 
-Off the clock I rebuild the things I depend on, from scratch, to find out why they work.
+I'm a software engineer who builds distributed systems: event-driven services in Kotlin, Kafka and Kubernetes. Currently at **Trade Republic**, previously at **Meta** and **Braze**.
+
+Off the clock I tinker: a terminal UI for watching AI agents, a tower-defense game, a blockchain from scratch. Building things is how I find out how they work.
 
 ## `projects/`
 
