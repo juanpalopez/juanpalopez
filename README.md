@@ -10,9 +10,9 @@
   <a href="https://linkedin.com/in/juanlopezguzman"><b>linkedin</b></a>
 </p>
 
-I'm a software engineer who builds distributed systems: event-driven services in Kotlin, Kafka and Kubernetes, designed to keep working when parts of them fail. Currently at **Trade Republic**, previously at **Meta** and **Braze**.
+I'm a software engineer who builds distributed systems: event-driven services in Kotlin, Kafka and Kubernetes. Currently at **Trade Republic**, previously at **Meta** and **Braze**.
 
-Off the clock I rebuild the things I depend on, from scratch, to find out why they work.
+Off the clock I tinker: a terminal UI for watching AI agents, a tower-defense game, a blockchain from scratch. Building things is how I find out how they work.
 
 ## `projects/`
 
