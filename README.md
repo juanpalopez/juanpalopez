@@ -7,7 +7,8 @@
 <p align="center">
   <a href="https://juanpalopez.github.io"><b>website</b></a> &nbsp;·&nbsp;
   <a href="https://juanpalopez.github.io/writing"><b>devlog</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/juanlopezguzman"><b>linkedin</b></a>
+  <a href="https://linkedin.com/in/juanlopezguzman"><b>linkedin</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@juanpalop_tech"><b>youtube</b></a>
 </p>
 
 <p align="center">
@@ -32,6 +33,16 @@ neonhive --demo
 ```
 
 `Rust` `ratatui` `TUI` `AI agents`
+
+### Written in [Blood](https://blood-lang.org)
+
+<p align="center">
+  <a href="https://github.com/juanpalopez/bloodman"><img src="./assets/card-bloodman.png" width="256" alt="bloodman: containers, and isolated sandboxes for AI agents. For Linux and macOS. Blood."></a>
+  <a href="https://github.com/juanpalopez/plasmux"><img src="./assets/card-plasmux.png" width="256" alt="plasmux: a terminal multiplexer with sessions that stay alive and a sidebar that tracks your AI agents. Blood."></a>
+  <a href="https://github.com/juanpalopez/cardio"><img src="./assets/card-cardio.png" width="256" alt="cardio: an async runtime, what Tokio does for Rust. 100,000 sleeping tasks on one thread. Blood."></a>
+</p>
+
+### More
 
 <p align="center">
   <a href="https://github.com/juanpalopez/psychic-bassoon"><img src="./assets/card-kingdom.png" width="392" alt="Kingdom of the Fold: tower defense in a folded-paper kingdom. In alpha, with builds for Linux, Windows and macOS. Godot 4, Blender."></a>
